@@ -1,0 +1,108 @@
+{
+  "total_mass_kg": 11.65,
+  "assembly_com_xyz_m": [
+    -0.0026,
+    0.0,
+    0.1685
+  ],
+  "inertias": {
+    "base_link": {
+      "mass_kg": 7.2,
+      "ixx": 0.074076,
+      "iyy": 0.14094,
+      "izz": 0.195965
+    },
+    "wheel": {
+      "mass_kg": 0.65,
+      "ixx": 0.001428,
+      "iyy": 0.002517,
+      "izz": 0.001428
+    },
+    "lidar_link": {
+      "mass_kg": 0.42,
+      "ixx": 0.000497,
+      "iyy": 0.000497,
+      "izz": 0.000568
+    },
+    "camera_link": {
+      "mass_kg": 0.28,
+      "ixx": 0.000545,
+      "iyy": 7.9e-05,
+      "izz": 0.000556
+    },
+    "compute_link": {
+      "mass_kg": 1.15,
+      "ixx": 0.004595,
+      "iyy": 0.003648,
+      "izz": 0.007506
+    }
+  },
+  "bom": [
+    {
+      "part": "Lower Chassis Tub + Battery Pack",
+      "qty": 1,
+      "mass_kg": 4.8,
+      "com_xyz_m": [
+        0.0,
+        0.0,
+        0.145
+      ],
+      "material": "Anodized 6061-T6 + LiFePO4"
+    },
+    {
+      "part": "Upper CNC Electronics Deck",
+      "qty": 1,
+      "mass_kg": 2.4,
+      "com_xyz_m": [
+        0.0,
+        0.0,
+        0.206
+      ],
+      "material": "6061-T6 Aluminum"
+    },
+    {
+      "part": "4WD Hub-Motor Drive Wheels",
+      "qty": 4,
+      "mass_kg": 0.65,
+      "com_xyz_m": [
+        0.0,
+        0.0,
+        0.088
+      ],
+      "material": "Rubber Tread + Al Hub"
+    },
+    {
+      "part": "Edge AI Compute Enclosure",
+      "qty": 1,
+      "mass_kg": 1.15,
+      "com_xyz_m": [
+        -0.105,
+        0.0,
+        0.262
+      ],
+      "material": "Finned Cast Aluminum"
+    },
+    {
+      "part": "360\u00b0 3D LiDAR Sensor Head",
+      "qty": 1,
+      "mass_kg": 0.42,
+      "com_xyz_m": [
+        0.075,
+        0.0,
+        0.405
+      ],
+      "material": "Al Housing + IR Optics"
+    },
+    {
+      "part": "Stereo RGB-D + Thermal Camera Bar",
+      "qty": 1,
+      "mass_kg": 0.28,
+      "com_xyz_m": [
+        0.212,
+        0.0,
+        0.258
+      ],
+      "material": "Anodized Al + Glass"
+    }
+  ]
+}

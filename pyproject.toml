@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-inspection-rover"
+version = "1.0.0"
+description = "End-to-end Autonomous Industrial Inspection Rover spanning Parametric CAD, Python Control/SLAM, ROS2 Nav2, Computer Vision, and Agentic AI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohsin Khan" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]

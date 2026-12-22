@@ -1,0 +1,42 @@
+{
+  "name": "autonomous_inspection_rover",
+  "revision": "1.0.0",
+  "units": "meters_kg",
+  "chassis": {
+    "lower_width": 0.295,
+    "lower_height": 0.072,
+    "lower_length": 0.440,
+    "lower_mass_kg": 4.8,
+    "deck_width": 0.328,
+    "deck_height": 0.054,
+    "deck_length": 0.468,
+    "deck_mass_kg": 2.4,
+    "material": "6061-T6 Aluminum + Anodized Frame"
+  },
+  "drivetrain": {
+    "wheel_radius": 0.088,
+    "wheel_width": 0.056,
+    "track_width": 0.430,
+    "wheelbase": 0.410,
+    "wheel_mass_kg": 0.65,
+    "max_linear_vel_mps": 1.20,
+    "max_angular_vel_radps": 1.65
+  },
+  "sensors": {
+    "lidar_pos_xyz": [0.075, 0.0, 0.405],
+    "lidar_radius": 0.052,
+    "lidar_height": 0.078,
+    "lidar_mass_kg": 0.42,
+    "lidar_range_m": 8.0,
+    "lidar_beams": 72,
+    "camera_pos_xyz": [0.212, 0.0, 0.258],
+    "camera_size_xyz": [0.044, 0.148, 0.038],
+    "camera_mass_kg": 0.28
+  },
+  "compute": {
+    "box_pos_xyz": [-0.105, 0.0, 0.262],
+    "box_size_xyz": [0.185, 0.210, 0.062],
+    "box_mass_kg": 1.15,
+    "battery_wh": 240.0
+  }
+}

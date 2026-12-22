@@ -1,0 +1,11 @@
+services:
+  rover-autonomy:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: autonomous-inspection-rover
+    network_mode: host
+    environment:
+      - ROS_DOMAIN_ID=42
+    volumes:
+      - ../docs/demos:/workspace/docs/demos

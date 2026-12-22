@@ -1,0 +1,30 @@
+{
+  "completed": true,
+  "stations_inspected": 6,
+  "anomalies_logged": 2,
+  "distance_traveled_m": 37.37,
+  "sim_duration_s": 54.2,
+  "slam_pose_rmse_m": 0.0694,
+  "map_coverage_pct": 85.4,
+  "dynamic_replans": 0,
+  "collisions": 0,
+  "final_battery_pct": 85.6,
+  "incidents": [
+    {
+      "incident_id": "INC-001",
+      "sim_time_s": 21.8,
+      "station_id": "ST-05",
+      "severity": "CRITICAL",
+      "summary": "LWIR thermal hotspot peaked at 78.7 C (1 cluster)",
+      "recommended_action": "Schedule immediate bearing lubrication and vibration check"
+    },
+    {
+      "incident_id": "INC-002",
+      "sim_time_s": 33.8,
+      "station_id": "ST-03",
+      "severity": "OVERPRESSURE",
+      "summary": "Dial pressure gauge measured 6.83 bar (conf 0.97)",
+      "recommended_action": "Throttle upstream intake valve and dispatch pressure technician"
+    }
+  ]
+}

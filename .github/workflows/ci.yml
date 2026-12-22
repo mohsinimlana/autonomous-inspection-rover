@@ -2,9 +2,9 @@ name: Autonomy Stack CI
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "publish/rover"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "publish/rover"]
 
 jobs:
   verify:
